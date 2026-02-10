@@ -1,0 +1,32 @@
+# ── Environment ──────────────────────────────────────────────
+.env
+.env.local
+!.env.example
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── IDE ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Local data ───────────────────────────────────────────────
+data/prospect.db
+data/prospect.db-shm
+data/prospect.db-wal
+data/exports/*.csv
+data/exports/*.json
